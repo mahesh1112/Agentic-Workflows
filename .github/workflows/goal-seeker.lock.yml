@@ -63,8 +63,6 @@ on:
     types:
       - created
       - edited
-  schedule:
-    - cron: "48 */2 * * 1-5"
   # skip-if-no-match: is:issue is:open label:goal # Skip-if-no-match processed as search check in pre-activation job
   workflow_dispatch:
     inputs:

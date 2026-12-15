@@ -59,8 +59,6 @@
 
 name: "Repo Darwin"
 on:
-  schedule:
-    - cron: "49 6 * * 1-5"  # Friendly format: daily on weekdays (scattered)
   # skip-if-match: # Skip-if-match processed as search check in pre-activation job
   # max: 3
   # query: is:pr is:open label:darwin

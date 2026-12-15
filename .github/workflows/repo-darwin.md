@@ -6,7 +6,6 @@ description: >-
   proves the change works by running it, and opens a single evidence-backed pull request.
 
 on:
-  schedule: daily on weekdays
   workflow_dispatch:
     inputs:
       focus:

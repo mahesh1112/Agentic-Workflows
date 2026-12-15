@@ -6,9 +6,6 @@ description: >-
   evidence. It can be steered, paused, or resumed with /goal comments.
 
 on:
-  # The loop heartbeat. gh-aw forbids self-dispatch, so the loop is a frequent schedule
-  # that skips cheaply whenever there is no open goal.
-  schedule: every 2 hours on weekdays
   workflow_dispatch:
     inputs:
       goal_issue:
